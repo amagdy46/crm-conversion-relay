@@ -1,0 +1,13 @@
+{
+  "defaultCurrency": "USD",
+  "stages": {
+    "Consultation Booked": {
+      "google": { "conversionAction": "customers/1234567890/conversionActions/111111111" },
+      "meta": { "eventName": "Schedule" }
+    },
+    "Closed Won": {
+      "google": { "conversionAction": "customers/1234567890/conversionActions/222222222", "defaultValue": 500 },
+      "meta": { "eventName": "Purchase", "defaultValue": 500 }
+    }
+  }
+}

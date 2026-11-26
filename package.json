@@ -1,0 +1,26 @@
+{
+  "name": "crm-conversion-relay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sends CRM pipeline stage changes to Google Ads and Meta as offline conversions, once each, with retries.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc",
+    "check": "tsc && vitest run"
+  },
+  "dependencies": {
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "packageManager": "pnpm@12.4.2"
+}
